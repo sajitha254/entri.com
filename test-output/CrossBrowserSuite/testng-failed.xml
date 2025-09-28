@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="tests" name="Failed suite [CrossBrowserSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="3" parallel="tests" name="Edge Test(failed)">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="demoqaproject.HomePageTest">
+        <methods>
+          <include name="timeralerts"/>
+          <include name="launchBrowser"/>
+          <include name="simplealerts"/>
+          <include name="alertframewindows"/>
+          <include name="checkbox"/>
+          <include name="homepagetest"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- demoqaproject.HomePageTest -->
+    </classes>
+  </test> <!-- Edge Test(failed) -->
+  <test thread-count="3" parallel="tests" name="ChromeTest(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="demoqaproject.AlertTest">
+        <methods>
+          <include name="promptalert"/>
+          <include name="launchBrowser"/>
+          <include name="confirmalert"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- demoqaproject.AlertTest -->
+      <class name="demoqaproject.HomePageTest">
+        <methods>
+          <include name="timeralerts"/>
+          <include name="launchBrowser"/>
+          <include name="simplealerts"/>
+          <include name="alertframewindows"/>
+          <include name="checkbox"/>
+          <include name="homepagetest"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- demoqaproject.HomePageTest -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+  <test thread-count="3" parallel="tests" name="FireFoxTest(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="demoqaproject.AlertTest">
+        <methods>
+          <include name="promptalert"/>
+          <include name="launchBrowser"/>
+          <include name="confirmalert"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- demoqaproject.AlertTest -->
+      <class name="demoqaproject.HomePageTest">
+        <methods>
+          <include name="timeralerts"/>
+          <include name="launchBrowser"/>
+          <include name="simplealerts"/>
+          <include name="alertframewindows"/>
+          <include name="checkbox"/>
+          <include name="homepagetest"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- demoqaproject.HomePageTest -->
+    </classes>
+  </test> <!-- FireFoxTest(failed) -->
+</suite> <!-- Failed suite [CrossBrowserSuite] -->
